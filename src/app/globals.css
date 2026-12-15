@@ -1,3 +1,4 @@
+/* ============== Tailwind Imports & Configuration ================= */
 @import "tailwindcss";
 @import "tw-animate-css";
 
@@ -43,6 +44,7 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
+/* =============== Light Theme Variables ==================*/
 :root {
   --background: #ffffff;
   --foreground: #6599c9;
@@ -84,6 +86,7 @@
   --sidebar-ring: oklch(0.704 0.04 256.788);
 }
 
+/* ================== Dark Theme Variables =====================*/
 .dark {
   --background: oklch(0.129 0.042 264.695);
   --foreground: oklch(0.984 0.003 247.858);
@@ -118,6 +121,7 @@
   --sidebar-ring: oklch(0.551 0.027 264.364);
 }
 
+/* =============== Loading Indicator Styles ================== */
 .loading {
   font-size: 17px;
 }
@@ -132,6 +136,7 @@
   width: 0px;
 }
 
+/* ================== Ellipsis Animation Keyframes ====================*/
 @keyframes ellipsis {
   to {
     width: .75em;    
@@ -144,6 +149,7 @@
   }
 }
 
+/* ================= Base Layer Styles ====================*/
 @layer base {
   * {
     @apply border-border outline-ring/50;
