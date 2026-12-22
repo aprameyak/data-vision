@@ -2,6 +2,8 @@
 
 # DataVision
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 DataVision takes a CSV file and runs an LLM-driven analysis on it: it cleans the data, proposes relationships worth testing, runs hypothesis tests with SciPy, and returns charts, p-values, and a plain-language summary. It was aimed at small-business owners who have data but no analyst.
 
 Built at Bitcamp 2025.
@@ -9,6 +11,13 @@ Built at Bitcamp 2025.
 Video demo: https://youtu.be/DR2BjuHC1mY
 
 ![DataVision demo](https://github.com/user-attachments/assets/c4546767-9ad2-44b5-9be6-b538bb63ceb1)
+
+## Local Development
+
+Prerequisites: Node.js, Python 3, and a Gemini API key (see [Environment Setup](#environment-setup)).
+
+- Backend (Flask, port 5000): `pip install -r requirements.txt`, then `python api/index.py` — full steps in [Getting started](#getting-started).
+- Frontend (Next.js, port 3000): `npm install`, then `npm run dev`, and open http://localhost:3000.
 
 ## Features
 
