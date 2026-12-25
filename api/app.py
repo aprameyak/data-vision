@@ -84,6 +84,9 @@ def clean_data():
         file_path = get_file_path(id)
         cleaning_result = clean.data_clean(df, llm, file_path)
         
+        if isinstance(cleaning_result, tuple):
+            return cleaning_result
+
         # Handle if cleaning_result contains Response objects
         if hasattr(cleaning_result, 'get_json'):
             cleaning_result = cleaning_result.get_json()
