@@ -178,6 +178,16 @@ export default function Chat() {
         <div ref={messagesEndRef} />
       </div>
 
+      {!inputMessage && !isLoading && (
+        <div className="px-3 py-2 border-t flex flex-wrap gap-2">
+          {["Summarize this dataset", "Which columns have missing values?", "Show the main trends"].map((q) => (
+            <Button key={q} variant="outline" size="sm" onClick={() => setInputMessage(q)}>
+              {q}
+            </Button>
+          ))}
+        </div>
+      )}
+
       <div className="p-3 border-t flex gap-2 bg-gray-50 rounded-b-lg">
         <Input
           value={inputMessage}
