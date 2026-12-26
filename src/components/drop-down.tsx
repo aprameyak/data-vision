@@ -49,6 +49,12 @@ export default function DropDown({
           >
             <div className="flex flex-row gap-5">
               <p className="text-lg font-medium">{text}</p>
+              {!view && (
+                <span className="flex items-center gap-2 text-sm text-gray-500" role="status">
+                  <Spinner />
+                  Analyzing…
+                </span>
+              )}
             </div>
           </AccordionTrigger>
           <AccordionContent className="pl-3 pr-7 w-full mt-4 ">
