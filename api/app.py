@@ -28,7 +28,7 @@ UPLOAD_FOLDER = 'uploads'
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 
 def get_file_path(id):
-    return os.path.join(UPLOAD_FOLDER, f"{id}.csv")
+    return os.path.join(UPLOAD_FOLDER, f"{os.path.basename(str(id))}.csv")
 
 uploaded_files = set()
 
