@@ -44,7 +44,7 @@ def filter_by_condition(input_str: str) -> str:
         return f"Error: {str(e)}. Required format: {{'column': 'col_name', 'condition': 'operator value'}}"
 
 llm = ChatGoogleGenerativeAI(
-    model="gemini-2.0-flash",
+    model="gemini-3.8-flash",
     google_api_key=api_key,
     temperature=0,
 )
