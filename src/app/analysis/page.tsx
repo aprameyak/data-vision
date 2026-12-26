@@ -15,6 +15,7 @@ function AnalysisContent() {
   const [isVisible, setIsVisible] = useState(false);
   const [analysis, setAnalysis] = useState<Partial<Analysis>>();
   const [fileReady, setFileReady] = useState(false);
+  const [loading, setLoading] = useState(true);
 
   const searchParams = useSearchParams();
   const id = searchParams.get("id");
@@ -29,6 +30,7 @@ function AnalysisContent() {
       await designProcedure();
       await hypothesisTest();
       await summarize();
+      setLoading(false);
     };
 
     load();
@@ -212,10 +214,10 @@ function AnalysisContent() {
     >
       <Header />
       <div className=" w-[80%] py-10 mx-auto flex flex-col gap-10">
-        <DropDown text="Data Cleaning" view={CleaningStepData} />
-        <DropDown text="Analysis Procedure" view={DesignStepData} />
-        <DropDown text="Statistical Tests" view={HypothesisTestingData} />
-        <DropDown text="Summary" view={AnalysisSummaryData} />
+        <DropDown text="Data Cleaning" view={CleaningStepData} loading={loading} />
+        <DropDown text="Analysis Procedure" view={DesignStepData} loading={loading} />
+        <DropDown text="Statistical Tests" view={HypothesisTestingData} loading={loading} />
+        <DropDown text="Summary" view={AnalysisSummaryData} loading={loading} />
         <Chat />
       </div>
     </div>
