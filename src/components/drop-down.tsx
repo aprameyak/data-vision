@@ -11,9 +11,11 @@ import Spinner from "./spinner";
 export default function DropDown({
   text,
   view,
+  loading,
 }: {
   text: string;
   view: any | undefined | null;
+  loading: boolean;
 }) {
   const [isVisible, setIsVisible] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
@@ -50,9 +52,9 @@ export default function DropDown({
             <div className="flex flex-row gap-5">
               <p className="text-lg font-medium">{text}</p>
               {!view && (
-                <span className="flex items-center gap-2 text-sm text-gray-500" role="status">
-                  <Spinner />
-                  Analyzing…
+                <span className="flex items-center gap-2 text-sm text-gray-500 whitespace-nowrap" role="status">
+                  {loading && <Spinner />}
+                  {loading ? "Analyzing…" : "No results"}
                 </span>
               )}
             </div>
