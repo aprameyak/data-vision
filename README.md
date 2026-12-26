@@ -30,7 +30,7 @@ Prerequisites: Node.js, Python 3, and a Gemini API key (see [Environment Setup](
 ## Tech stack
 
 - Frontend: Next.js 15, React 19, TypeScript, Tailwind CSS 4, Radix UI / shadcn components
-- Backend: Flask, LangChain and LangGraph, Google Gemini (`gemini-2.0-flash`)
+- Backend: Flask, LangChain and LangGraph, Google Gemini (`gemini-3.8-flash`)
 - Analysis: pandas, NumPy, SciPy, Matplotlib, Seaborn
 
 ## Environment Setup
